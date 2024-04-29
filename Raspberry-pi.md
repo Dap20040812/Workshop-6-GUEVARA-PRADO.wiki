@@ -1,0 +1,1 @@
+Se utilizó una raspberry pi 4 con el rol de master para esta conexión i2c, encargada de leer los datos del arduino y mandar los datos a nuestro dashboard en thingspeak
