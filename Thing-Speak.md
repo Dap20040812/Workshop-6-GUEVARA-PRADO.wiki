@@ -5,6 +5,7 @@ En la plataforma Thing Speak se creó el canal correspondiente para la comunicac
 Este canal se configuró para leer los datos de la variable temperatura, para esto se dispusieron 3 diferentes interfaces para poder observar los datos de la mejor forma, esto tenían una frecuencia de actualización de 15 segundos.
 
 Con esta gráfica se busca poder ver el histórico de medida de nuestro sensor y poder identificar los putos de mayor cambio en el tiempo.
+
 <img width="483" alt="image" src="https://github.com/Dap20040812/Workshop-6-GUEVARA-PRADO/assets/78450717/27cd8dbc-fa99-4164-a905-64832d8e365e">
 
 Este monitor no permite una visualización rápida de la actual temperatura y su ubicación en los rangos de nuestro sensor.
