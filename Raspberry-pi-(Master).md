@@ -8,4 +8,6 @@ Para la conexión con thing speak se utilizó la librería de python correspondi
 
 ![image](https://github.com/Dap20040812/Workshop-6-GUEVARA-PRADO/assets/78450717/7d3741fb-c825-4d16-bc4b-84694f65c9c0)
 
-finalmete se implemento un while que se encargara de leer los datos hasta que el programa sea detenido en intervalos de 1 segundo.
+Finalmente, se implementó un while que se encargara de leer los datos hasta que el programa sea detenido en intervalos de 1 segundo.
+
+![image](https://github.com/Dap20040812/Workshop-6-GUEVARA-PRADO/assets/78450717/3b31ffbc-de3c-44e8-92a5-d121c693e267)
